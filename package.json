@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bshack/white-label-router.git"
+    "url": "git+https://github.com/Shackelford-Creative/white-label-router.git"
   },
   "contributors": [
     {
@@ -42,10 +42,13 @@
     "serverless",
     "universal"
   ],
-  "author": "bshack",
+  "author": {
+    "name": "Shackelford Creative, LLC",
+    "url": "https://github.com/Shackelford-Creative"
+  },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bshack/white-label-router/issues"
+    "url": "https://github.com/Shackelford-Creative/white-label-router/issues"
   },
   "homepage": "https://whitelabeljs.org/docs/router/",
   "scripts": {
