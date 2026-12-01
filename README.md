@@ -14,10 +14,10 @@ White Label keeps URLs, links, history, and server requests visible rather than 
 
 Use it independently or compose it with the rest of White Label:
 
-- [`white-label-mediator`](https://github.com/bshack/white-label-mediator) can publish `router:navigate` intent.
-- [`white-label-model`](https://github.com/bshack/white-label-model) can own state changed by a route.
-- [`white-label-view`](https://github.com/bshack/white-label-view) can own the rendering lifecycle started by a route.
-- [`generator-white-label`](https://github.com/bshack/white-label) demonstrates the complete composition.
+- [`white-label-mediator`](https://github.com/Shackelford-Creative/white-label-mediator) can publish `router:navigate` intent.
+- [`white-label-model`](https://github.com/Shackelford-Creative/white-label-model) can own state changed by a route.
+- [`white-label-view`](https://github.com/Shackelford-Creative/white-label-view) can own the rendering lifecycle started by a route.
+- [`generator-white-label`](https://github.com/Shackelford-Creative/white-label) demonstrates the complete composition.
 
 The package has no runtime dependency on the other White Label packages.
 
