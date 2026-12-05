@@ -1,6 +1,6 @@
 {
   "name": "white-label-router",
-  "version": "6.3.0",
+  "version": "6.3.1",
   "description": "Framework-independent TypeScript router for progressive enhancement in browser, server-rendered, and Node.js applications, with scoped links, guards, and accessible navigation.",
   "sideEffects": false,
   "main": "dist/index.js",
@@ -106,5 +106,9 @@
       "require": "./dist/index.js",
       "default": "./dist/index.js"
     }
+  },
+  "overrides": {
+    "glob": "14.0.7",
+    "minimatch": "11.0.10"
   }
 }
